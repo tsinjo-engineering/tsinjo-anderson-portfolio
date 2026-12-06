@@ -1,649 +1,466 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tsinjo Anderson — Ingénieur Électronique</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=IBM+Plex+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="description" content="Portfolio of Tsinjo Anderson, an electronics engineer in Antsirabe, Madagascar. Embedded systems, control, automation, robotics and solar energy." data-fr-content="Portfolio de Tsinjo Anderson, ingénieur en électronique à Antsirabe, Madagascar. Systèmes embarqués, commande, automatisme, robotique et énergie solaire.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tsinjo Anderson — Electronics Engineer" data-fr-content="Tsinjo Anderson — Ingénieur en électronique">
+  <meta property="og:description" content="Electronics, embedded systems and applied technology." data-fr-content="Électronique, systèmes embarqués et technologies appliquées.">
+  <meta property="og:locale" content="en_US" data-fr-content="fr_FR">
+  <link rel="alternate" hreflang="en" href="./?lang=en">
+  <link rel="alternate" hreflang="fr" href="./?lang=fr">
+  <link rel="alternate" hreflang="x-default" href="./">
+  <title data-fr="Tsinjo Anderson — Ingénieur en électronique">Tsinjo Anderson — Electronics Engineer</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main" data-fr="Aller au contenu">Skip to content</a>
 
-<div id="preloader">
-  <div class="loader-ring"></div>
-  <div class="preloader-text">Veuillez patienter...</div>
-</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Tsinjo Anderson — home" data-fr-aria-label="Tsinjo Anderson — accueil">
+      <span class="brand-name">TSINJO ANDERSON</span>
+      <span class="brand-descriptor" data-fr="Ingénierie électronique et technologies appliquées">Electronics Engineering &amp; Applied Technology</span>
+    </a>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation" data-fr-aria-label="Navigation principale">
+      <a href="#about" data-fr="À propos">About</a>
+      <a href="#skills" data-fr="Domaines">Fields</a>
+      <a href="#field-experience" data-fr="Interventions">Field work</a>
+      <a href="#projects" data-fr="Projets">Projects</a>
+      <a href="#training" data-fr="Formation">Teaching</a>
+      <a href="#culture" data-fr="Culture scientifique">Technical notes</a>
+      <a href="#contact" data-fr="Contact">Contact</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Choose language" data-fr-aria-label="Choisir la langue">
+      <button class="language-choice" type="button" data-language="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <span aria-hidden="true">|</span>
+      <button class="language-choice" type="button" data-language="fr" lang="fr" aria-pressed="false" aria-label="Français">FR</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open menu" data-fr-aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <a class="header-contact" href="#opportunities"><span data-fr="Opportunités">Opportunities</span> <span aria-hidden="true">↗</span></a>
+  </header>
 
-<div id="progress"></div>
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
+  <main id="main">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow" data-fr="Électronique · Commande · Systèmes embarqués">Electronics · Control · Embedded systems</p>
+        <h1 id="hero-title"><span data-fr="Ingénieur en électronique">Electronics Engineer</span><span class="accent">.</span></h1>
+        <p class="hero-name">Tsinjo Anderson Ratsimbanantenaina</p>
+        <p class="hero-intro" data-fr="Je conçois, expérimente et améliore des systèmes électroniques. Mon travail relie les circuits, les microcontrôleurs et les besoins concrets du terrain.">I design, test and improve electronic systems. My work connects circuits, microcontrollers and practical needs in the field.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects"><span data-fr="Découvrir mes projets">View engineering projects</span> <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#contact" data-fr="Me contacter">Contact me</a>
+        </div>
+        <p class="personal-signature" data-fr="Comprendre le système. Tester avec méthode. Construire ce qui est utile.">Understand the system. Test methodically. Build what is useful.</p>
+      </div>
+      <aside class="hero-aside" aria-label="Profile overview" data-fr-aria-label="Repères">
+        <figure class="hero-portrait">
+          <img src="assets/images/profile-portrait.jpg" width="558" height="800" alt="Professional portrait" data-fr-alt="Portrait professionnel" fetchpriority="high">
+          <figcaption>Tsinjo Anderson</figcaption>
+        </figure>
+        <div class="hero-facts">
+          <div><p data-fr="Ingénierie électronique">Electronics engineering</p></div>
+          <div><p data-fr="Activité indépendante">Independent technical services</p></div>
+          <div><p>Antsirabe, Madagascar</p></div>
+        </div>
+        <p data-fr="Interventions, projets et transmission de connaissances.">Field work, projects and knowledge sharing.</p>
+      </aside>
+    </section>
 
-<!-- NAV -->
-<nav id="navbar">
-  <div class="nav-brand">
-    <img src="assets/images/1.png" alt="Photo de profil Tsinjo Anderson" class="nav-photo">
-    <div class="nav-logo">Tsinjo Anderson</div>
-  </div>
-  <div class="nav-links">
-    <a href="#about">À propos</a>
-    <a href="#skills">Compétences</a>
-    <a href="#projects">Projets</a>
-    <a href="#contact">Contact</a>
-  </div>
-  <a href="CV-Tsinjo-Anderson.pdf" class="nav-cta btn-primary" download>Télécharger CV</a>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-grid-bg"></div>
-  <div class="hero-glow"></div>
-  <div class="hero-glow2"></div>
-  <div class="hero-inner">
-    <div class="hero-content">
-      <div class="hero-tag">Ingénieur Électronique Industriel · Systèmes Embarqués</div>
-      <h1 class="hero-name">
-        <span class="first">TSINJO</span>
-        <span class="last">ANDERSON<span class="accent-word">.</span></span>
-      </h1>
-      <p class="hero-title">Architecture de contrôle embarqué & automatisation industrielle</p>
-      <div class="hero-profile-card">
-        <img src="assets/images/1.png" alt="Photo d'identité de Tsinjo Anderson" class="hero-avatar">
-        <div class="hero-profile-copy">
-          <div class="hero-profile-name">Ingénieur électronique & responsable sécurité embarquée</div>
-          <div class="hero-badges">
-            <span>Firmware sécurisé</span>
-            <span>Automatismes industriels</span>
-            <span>IoT & supervision</span>
+    <section class="section section-muted" id="about" aria-labelledby="about-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow"><span data-fr="À propos">About</span></p>
+          <h2 id="about-title" data-fr="Une pratique tournée vers le concret.">An engineering practice grounded in real-world needs.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-fr="Je suis Tsinjo Anderson, ingénieur en électronique diplômé en électronique et commande à Antsirabe en 2025. Ma formation et mes projets m'ont conduit vers les systèmes embarqués, l'automatisme et les applications liées à l'énergie.">I am Tsinjo Anderson, an electronics engineer who graduated in Electronics and Control Engineering in Antsirabe in 2025. My studies and projects have led me to embedded systems, automation and energy applications.</p>
+            <p data-fr="J'aime comprendre comment un système fonctionne dans son ensemble : du signal mesuré au circuit, du programme au comportement de l'équipement. J'avance par essais, mesures et ajustements, en gardant en tête les contraintes d'utilisation.">I like to understand how a system works as a whole: from the measured signal to the circuit, and from the program to the equipment's behaviour. I work through tests, measurements and adjustments, keeping practical constraints in view.</p>
+            <p data-fr="Je partage ici les domaines que j'explore et les réalisations présentées dans mon portfolio. Les détails, schémas et documents seront ajoutés lorsqu'ils seront disponibles.">This portfolio brings together my technical fields and documented work. Further details, diagrams and project documents will be added when they are available.</p>
+          </div>
+          <div class="about-aside">
+            <figure class="about-portrait">
+              <img src="assets/images/portrait-antserabe.jpg" width="1000" height="957" alt="Outdoor portrait of Tsinjo Anderson" data-fr-alt="Portrait extérieur de Tsinjo Anderson" loading="lazy" decoding="async">
+              <figcaption data-fr="Portrait extérieur">Outdoor portrait</figcaption>
+            </figure>
+            <dl class="profile-facts">
+              <div><dt data-fr="Formation">Education</dt><dd data-fr="Électronique et commande">Electronics and control</dd></div>
+              <div><dt data-fr="Lieu">Location</dt><dd>Antsirabe, Madagascar</dd></div>
+              <div><dt data-fr="Langues">Languages</dt><dd>Malagasy, French, English</dd></div>
+              <div><dt data-fr="Fil conducteur">Guiding approach</dt><dd data-fr="Mesurer, comprendre, améliorer">Measure, understand, improve</dd></div>
+            </dl>
           </div>
         </div>
       </div>
-      <p class="hero-desc">
-        Diplômé de l'Université Polytechnique d'Antsirabe, je conçois des systèmes électroniques robustes, des commandes industrielles sur MCU et des solutions automatisées pour des applications réelles à Madagascar.
-      </p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn-primary">Voir mes projets</a>
-        <a href="#contact" class="btn-ghost">Me contacter</a>
-      </div>
-    </div>
-    <div class="hero-stats">
-      <div class="stat-item">
-        <div class="stat-num">8+</div>
-        <div class="stat-label">Projets réalisés</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">3</div>
-        <div class="stat-label">Stages terrain</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">2025</div>
-        <div class="stat-label">Promotion</div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="section-label">01 — Profil</div>
-  <h2 class="section-title">Qui suis-je<span style="color:var(--accent)">?</span></h2>
-  <div class="about-grid">
-    <div class="about-text">
-      <p>
-        Je suis <strong>Tsinjo Anderson RATSIMBANANTENAINA</strong>, ingénieur électronique fraîchement diplômé de l'<strong>Université Polytechnique d'Antsirabe Vakinankaratra</strong>, promotion 2025. Ma spécialité : systèmes électroniques embarqués et commande industrielle.
-      </p>
-      <p>
-        Mon parcours m'a formé à la conception de circuits électroniques, à la programmation de microcontrôleurs (Arduino, STM32, ESP32), aux automatismes PLC, et aux systèmes SCADA. J'ai appliqué ces compétences dans des contextes industriels locaux à Madagascar, notamment dans les domaines de l'énergie solaire et de la gestion de l'eau.
-      </p>
-      <p>
-        Je crois que la technologie électronique peut transformer profondément les infrastructures à Madagascar — et je veux en être un acteur clé.
-      </p>
-      <div class="info-card">
-        <div class="info-row">
-          <span class="key">NOM COMPLET</span>
-          <span class="val">RATSIMBANANTENAINA Tsinjo Anderson</span>
-        </div>
-        <div class="info-row">
-          <span class="key">LOCALISATION</span>
-          <span class="val">Antsirabe, Madagascar</span>
-        </div>
-        <div class="info-row">
-          <span class="key">TÉLÉPHONE</span>
-          <span class="val"><a href="tel:+261388543013">+261 38 854 30 13</a></span>
-        </div>
-        <div class="info-row">
-          <span class="key">EMAIL</span>
-          <span class="val"><a href="mailto:tsinjomarkov0310@gmail.com">tsinjomarkov0310@gmail.com</a></span>
-        </div>
-        <div class="info-row">
-          <span class="key">FORMATION</span>
-          <span class="val">UPA Vakinankaratra — Diplôme Ingénieur 2025</span>
-        </div>
-        <div class="info-row">
-          <span class="key">DISPONIBILITÉ</span>
-          <span class="val" style="color:var(--accent)">● Disponible immédiatement</span>
-        </div>
+    <section class="section section-wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span data-fr="Domaines techniques">Technical fields</span></p>
+        <h2 id="skills-title" data-fr="Des outils au service de l’ingénierie.">Tools in service of engineering.</h2>
+        <p class="section-lead" data-fr="Des compétences et outils liés à mes études, à mes projets et à mes activités de formation.">Skills and tools developed through my studies, projects and teaching activities.</p>
       </div>
-      <div class="info-card">
-        <div class="resume-section">
-          <p><strong>Lot 07B410BIS Antseva, FKT Ambohimanarivo, Antsirabe</strong></p>
-          <p><strong>Téléphone :</strong> <a href="tel:+261335184875">+261 33 51 848 75</a></p>
-          <p><strong>Email :</strong> <a href="mailto:tsinjomarkov0310@gmail.com">tsinjomarkov0310@gmail.com</a></p>
-          <p><strong>Statut :</strong> Étudiant · Formateur · Entrepreneur</p>
-        </div>
-        <div class="resume-section">
-          <p><em>« Passionné par les systèmes embarqués et les nouvelles technologies »</em></p>
-        </div>
-        <div class="resume-section">
-          <h3>Expériences professionnelles</h3>
-          <p><strong>Fondateur & Formateur – Krukov Tek</strong> (Depuis 2022) : Formation en informatique, électronique, réseau et robotique. Conception de programmes pédagogiques et services informatiques.</p>
-          <p><strong>Enseignant en Mathématiques – Collège Le Bambino Tsarasotra</strong> (Depuis 2024) : Application de méthodes pédagogiques modernes adaptées aux élèves.</p>
-          <p><strong>Formateur en Automatisme et Robotique – ONIFRA Antsirabe</strong> (2024) : Cours sur les systèmes automatisés et la robotique, accompagnement des étudiants dans leurs projets pratiques.</p>
-          <p><strong>Formateur en Maintenance Informatique et Réseau – SPV Felana</strong> (2023-2024) : Formation en dépannage et maintenance des systèmes informatiques et réseaux.</p>
-          <p><strong>Enseignant en Cours du Soir – Mathématiques Niveau Terminale</strong> (Depuis 2020) : Approche pédagogique adaptée pour améliorer la compréhension et les performances.</p>
-        </div>
-        <div class="resume-section">
-          <h3>Autres expériences</h3>
-          <p><strong>Technicien Informatique Professionnel</strong> (Depuis 2020) : Maintenance, installation et administration de systèmes et réseaux, assistance informatique.</p>
-          <p><strong>Photographe d’événements</strong> : Organisation et couverture photographique d’événements.</p>
-          <p><strong>Stages</strong> : Vaccination FAV POLIO 2023, Caritas Mandaniresaka 2023-2024, Agence Transport Terrestre 2022, Bureau Douane 2022.</p>
-        </div>
-        <div class="resume-section">
-          <h3>Formations & diplômes</h3>
-          <p>Master à visée de recherche — École doctorale polytechnique Vontovorona Antananarivo(En cours)</p>
-          <p>Master 2 - Ingénieur Électronique & Commande — Université de Vakinankaratra Antsirabe (2025)</p>
-          <p>Licence Électronique & Commande — IES Antsirabe Vakinankaratra (2023)</p>
-          <p>Baccalauréat Scientifique — Lycée Betafo (2019)</p>
-          <p>BEPC — Collège Les Trois Pins Betafo (2015)</p>
-          <p>CEPE — Collège Les Trois Pins Betafo (2011)</p>
-        </div>
-        <div class="resume-section">
-          <h3>Certifications & formations</h3>
-          <ul>
-            <li>Web Freelancer Malagasy — Ministère de l’Enseignement Technique (2024)</li>
-            <li>Leadership & Management — Tily Eto Madagasikara</li>
-            <li>Premiers Secours — Croix-Rouge Malagasy</li>
-            <li>MS Office — INATE Antsirabe (2019)</li>
-          </ul>
-        </div>
-        <div class="resume-section">
-          <h3>Engagements</h3>
-          <p>Président — ENESA (Association des Étudiants en Électronique, 2024)</p>
-          <p>Président — Club Découverte, Lycée Betafo (2018-2019)</p>
-        </div>
-        <div class="resume-section">
-          <h3>Langues & intérêts</h3>
-          <p>Malagasy (Natif) · Français (Courant) · Anglais (Intermédiaire)</p>
-          <p>Compétences : Réseau, Programmation, Robotique, Gestion de projets, Pédagogie</p>
-          <p>Intérêts : Lecture, Développement de projets, Randonnée & Camping</p>
-        </div>
+      <div class="skills-grid">
+      <article class="skill-card"><h3 data-fr="Électronique">Electronics</h3><p data-fr="Circuits analogiques et numériques, conception de PCB et prototypage.">Analog and digital circuits, PCB design and prototyping.</p><ul class="tag-list"><li>KiCad</li><li>Altium</li><li>SPICE</li><li>Oscilloscope</li></ul></article>
+      <article class="skill-card"><h3 data-fr="Systèmes embarqués">Embedded systems</h3><p data-fr="Programmation de microcontrôleurs et échanges entre périphériques.">Microcontroller programming and peripheral communication.</p><ul class="tag-list"><li>STM32</li><li>ESP32</li><li>Arduino</li><li>C / C++</li><li>UART · I²C · SPI</li></ul></article>
+      <article class="skill-card"><h3 data-fr="Automatisme">Industrial automation</h3><p data-fr="Commande d’équipements, logique automate et supervision.">Equipment control, PLC logic and monitoring.</p><ul class="tag-list"><li>Siemens S7</li><li>TIA Portal</li><li>Ladder</li><li>SCADA</li><li>PID</li></ul></article>
+      <article class="skill-card"><h3 data-fr="Robotique et prototypage">Robotics and prototyping</h3><p data-fr="Travaux pratiques et accompagnement en automatisme et robotique.">Practical work and learning activities in automation and robotics.</p><ul class="tag-list"><li data-fr="Prototypage">Prototyping</li><li data-fr="Microcontrôleurs">Microcontrollers</li><li data-fr="Commande">Control</li></ul></article>
+      <article class="skill-card"><h3 data-fr="Internet des objets (IoT)">Internet of Things (IoT)</h3><p data-fr="Acquisition et transmission de données pour le suivi de systèmes.">Data acquisition and transmission for system monitoring.</p><ul class="tag-list"><li>ESP32</li><li>LoRa</li><li>MQTT</li><li>Node-RED</li><li>GSM</li></ul></article>
+      <article class="skill-card"><h3 data-fr="Énergie solaire">Solar energy</h3><p data-fr="Systèmes photovoltaïques, stockage et régulation associés aux projets présentés.">Photovoltaic systems, storage and control related to the projects presented.</p><ul class="tag-list"><li data-fr="Photovoltaïque">Photovoltaics</li><li>MPPT</li><li data-fr="Batteries">Batteries</li><li data-fr="Onduleur">Inverter</li></ul></article>
+      <article class="skill-card"><h3 data-fr="Réseaux et télécommunications">Networks and telecommunications</h3><p data-fr="Maintenance réseau et protocoles de communication utilisés en automatisme et IoT.">Network maintenance and communication protocols used in automation and IoT.</p><ul class="tag-list"><li>Modbus</li><li>RS485</li><li>LoRa</li><li>GSM / GPRS</li></ul></article>
+      <article class="skill-card"><h3 data-fr="Mesure et outils logiciels">Measurement and software tools</h3><p data-fr="Instrumentation, diagnostic et outils de simulation ou de traitement.">Instrumentation, diagnostics and simulation or data-processing tools.</p><ul class="tag-list"><li>Oscilloscope</li><li>MATLAB / Simulink</li><li>Python</li><li>LabVIEW</li></ul></article>
       </div>
-    </div>
-    <div class="about-visual">
-      <div class="circuit-card">
-        <svg class="circuit-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Circuit traces -->
-          <line x1="40" y1="150" x2="120" y2="150" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="120" y1="150" x2="120" y2="80" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="120" y1="80" x2="200" y2="80" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="200" y1="80" x2="200" y2="150" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="200" y1="150" x2="300" y2="150" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="300" y1="150" x2="300" y2="220" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="300" y1="220" x2="160" y2="220" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="160" y1="220" x2="160" y2="150" stroke="#00e5a0" stroke-width="1.5"/>
-          <!-- IC chip -->
-          <rect x="155" y="120" width="90" height="60" fill="#0a0c0f" stroke="#00e5a0" stroke-width="1.5" rx="2"/>
-          <text x="200" y="148" fill="#00e5a0" font-family="monospace" font-size="9" text-anchor="middle">STM32F4</text>
-          <text x="200" y="162" fill="#6b7585" font-family="monospace" font-size="7" text-anchor="middle">MCU</text>
-          <!-- Resistors -->
-          <rect x="55" y="143" width="30" height="14" fill="#0a0c0f" stroke="#ff5c35" stroke-width="1" rx="2"/>
-          <text x="70" y="152" fill="#ff5c35" font-family="monospace" font-size="7" text-anchor="middle">R1</text>
-          <!-- Capacitor -->
-          <line x1="270" y1="143" x2="270" y2="157" stroke="#f5c842" stroke-width="2"/>
-          <line x1="264" y1="143" x2="276" y2="143" stroke="#f5c842" stroke-width="1.5"/>
-          <line x1="264" y1="157" x2="276" y2="157" stroke="#f5c842" stroke-width="1.5"/>
-          <!-- Nodes -->
-          <circle cx="120" cy="150" r="4" fill="#00e5a0"/>
-          <circle cx="200" cy="150" r="4" fill="#00e5a0"/>
-          <circle cx="300" cy="150" r="4" fill="#00e5a0"/>
-          <circle cx="160" cy="220" r="3" fill="#00e5a0" opacity="0.5"/>
-          <!-- Connectors -->
-          <circle cx="40" cy="150" r="4" fill="none" stroke="#00e5a0" stroke-width="1.5"/>
-          <circle cx="360" cy="150" r="4" fill="none" stroke="#00e5a0" stroke-width="1.5"/>
-          <line x1="300" y1="150" x2="360" y2="150" stroke="#00e5a0" stroke-width="1.5" stroke-dasharray="4 4"/>
-          <!-- LED indicator -->
-          <circle cx="120" cy="80" r="6" fill="#ff5c35" opacity="0.7"/>
-          <circle cx="120" cy="80" r="3" fill="#ff5c35"/>
-        </svg>
+    </section>
 
-        <div class="badges-wrap">
-          <div style="font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:2px;margin-bottom:12px;text-transform:uppercase;">Spécialités</div>
-          <span class="specialite-badge">Électronique embarquée</span>
-          <span class="specialite-badge">Systèmes de commande</span>
-          <span class="specialite-badge">IoT industriel</span>
-          <span class="specialite-badge">Énergie renouvelable</span>
-          <span class="specialite-badge">PCB Design</span>
-          <span class="specialite-badge">SCADA</span>
+    <section class="section section-muted" id="field-experience" aria-labelledby="field-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow"><span data-fr="Terrain">Field work</span></p>
+          <h2 id="field-title" data-fr="Interventions et prestations techniques.">Technical field work and services.</h2>
+          <p class="section-lead" data-fr="J’exerce principalement en indépendant comme ingénieur en électronique et prestataire de services techniques. Mon expérience se construit au fil des interventions, de la maintenance, des projets et de la formation.">I work mainly as an independent electronics engineer and technical service provider. My experience comes from field work, maintenance, projects and teaching.</p>
+        </div>
+        <div class="field-grid">
+          <article class="field-card">
+              <span class="field-label" data-fr="Connectivité">Connectivity</span>
+              <h3 data-fr="Installation Starlink">Starlink installation</h3>
+              <p data-fr="Installation et configuration de systèmes Starlink. La photographie de la galerie montre un terminal et son antenne ; aucun client ni aucune date n’est mentionné.">Installation and configuration of Starlink systems. The gallery photo shows a terminal and antenna; no client or date is identified.</p>
+              <details class="project-details"><summary data-fr="Informations à compléter">Details to confirm</summary><p data-fr="Contexte et besoin, équipements exacts, opérations réalisées et éventuelles difficultés — uniquement avec les informations et autorisations nécessaires.">Context and requirements, exact equipment, work performed and any technical challenges—subject to verification and permission to share.</p></details>
+          </article>
+          <article class="field-card">
+              <span class="field-label" data-fr="Vidéosurveillance">Video surveillance</span>
+              <h3 data-fr="Caméras analogiques et IP">Analogue and IP cameras</h3>
+              <p data-fr="Installation, configuration et dépannage de systèmes de vidéosurveillance analogiques et IP.">Installation, configuration and troubleshooting of analogue and IP video-surveillance systems.</p>
+              <details class="project-details"><summary data-fr="Informations à compléter">Details to confirm</summary><p data-fr="Contexte, modèle des équipements, opérations et résultat de chaque intervention documentée.">Context, equipment models, work performed and outcome for each documented service call.</p></details>
+          </article>
+          <article class="field-card">
+            <span class="field-label" data-fr="Réseaux">Networking</span>
+            <h3 data-fr="Réseaux filaires et Wi-Fi">Wired networks and Wi-Fi</h3>
+            <p data-fr="Installation de réseaux informatiques filaires, câblage Ethernet, organisation des connexions, configuration Wi‑Fi et dépannage d’équipements réseau.">Wired network installation, Ethernet cabling, connection management, Wi-Fi setup and network equipment troubleshooting.</p>
+            <details class="project-details"><summary data-fr="Informations à compléter">Details to confirm</summary><p data-fr="Contexte, topologie, équipements, opérations et difficultés rencontrées, si ces informations peuvent être partagées.">Context, topology, equipment, work performed and challenges, where sharing is permitted.</p></details>
+          </article>
+          <article class="field-card">
+            <span class="field-label" data-fr="Maintenance">Maintenance</span>
+            <h3 data-fr="Maintenance informatique et assistance technique">Computer maintenance and support</h3>
+            <p data-fr="Installation, configuration et maintenance d’ordinateurs et de logiciels ; diagnostic de pannes matérielles et logicielles.">Computer and software installation, configuration and maintenance; hardware and software fault diagnosis.</p>
+            <details class="project-details"><summary data-fr="Informations à compléter">Details to confirm</summary><p data-fr="Type de panne, méthode de diagnostic et solution retenue, sans publier de données de client.">Fault type, diagnostic approach and solution, without disclosing client information.</p></details>
+          </article>
+        </div>
+        <div class="field-gallery">
+          <h3 data-fr="Photographies d’interventions">Field work photographs</h3>
+          <div class="field-gallery-grid">
+            <figure class="field-photo">
+              <a class="photo-zoom" href="assets/projects/starlink-installation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge the Starlink installation photo" data-fr-aria-label="Agrandir la photo de l’installation Starlink">
+                <img src="assets/projects/starlink-installation.jpg" width="960" height="1280" alt="Starlink antenna and terminal photographed during an installation" data-fr-alt="Antenne et terminal Starlink photographiés lors d’une intervention" loading="lazy" decoding="async">
+              </a>
+              <figcaption><span data-fr="Installation Starlink · antenne et terminal visibles.">Starlink installation · antenna and terminal visible.</span> <a href="assets/projects/starlink-installation.jpg" target="_blank" rel="noopener noreferrer"><span data-fr="Agrandir">Enlarge</span> ↗</a></figcaption>
+            </figure>
+            <figure class="field-photo">
+              <a class="photo-zoom" href="assets/projects/field-installation-pending.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge the outdoor field work photo" data-fr-aria-label="Agrandir la photo d’une intervention extérieure">
+                <img src="assets/projects/field-installation-pending.jpg" width="604" height="1280" alt="Outdoor work on a vertical support; the equipment cannot be identified" data-fr-alt="Intervention extérieure sur un support vertical ; l’équipement n’est pas identifiable" loading="lazy" decoding="async">
+              </a>
+              <figcaption><span data-fr="Intervention extérieure · nature du matériel à confirmer.">Outdoor work · equipment type to be confirmed.</span> <a href="assets/projects/field-installation-pending.jpg" target="_blank" rel="noopener noreferrer"><span data-fr="Agrandir">Enlarge</span> ↗</a></figcaption>
+            </figure>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-label">02 — Expertise</div>
-  <h2 class="section-title">Compétences<span style="color:var(--accent)">.</span></h2>
-  <div class="skills-grid">
-    <div class="skill-block">
-      <div class="skill-icon"><img src="assets/icons/carte-pcb.png" alt="PCB icon"></div>
-      <h3>Électronique & Circuits</h3>
-      <p style="font-size:13px;color:var(--muted);line-height:1.7;">Conception de cartes PCB, analyse de circuits analogiques/numériques, simulation et prototypage de systèmes électroniques embarqués.</p>
-      <div class="skill-tags">
-        <span class="tag hot">PCB KiCad</span>
-        <span class="tag hot">Altium</span>
-        <span class="tag">SPICE Sim</span>
-        <span class="tag">Oscilloscope</span>
-        <span class="tag">FPGA Basics</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <div class="skill-icon"><img src="assets/icons/mcu.png" alt="MCU icon"></div>
-      <h3>Microcontrôleurs & Embarqué</h3>
-      <p style="font-size:13px;color:var(--muted);line-height:1.7;">Programmation bas-niveau de microcontrôleurs pour systèmes temps réel, gestion des interruptions, protocoles de communication industriels.</p>
-      <div class="skill-tags">
-        <span class="tag hot">STM32</span>
-        <span class="tag hot">ESP32</span>
-        <span class="tag hot">Arduino</span>
-        <span class="tag">C / C++</span>
-        <span class="tag">UART/I2C/SPI</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <div class="skill-icon"><img src="assets/icons/plc.png" alt="PLC icon"></div>
-      <h3>Automatismes & PLC</h3>
-      <p style="font-size:13px;color:var(--muted);line-height:1.7;">Programmation d'automates industriels (Siemens S7, Schneider), supervision SCADA, régulation PID et contrôle de procédés industriels.</p>
-      <div class="skill-tags">
-        <span class="tag hot">Siemens S7-1200</span>
-        <span class="tag">TIA Portal</span>
-        <span class="tag">LADDER</span>
-        <span class="tag">SCADA</span>
-        <span class="tag">PID Control</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <div class="skill-icon"><img src="assets/icons/solar-power.png" alt="Solar icon"></div>
-      <h3>Énergies Renouvelables</h3>
-      <p style="font-size:13px;color:var(--muted);line-height:1.7;">Dimensionnement de systèmes solaires photovoltaïques autonomes et hybrides, onduleurs, batteries, charge controllers MPPT.</p>
-      <div class="skill-tags">
-        <span class="tag hot">PV System Design</span>
-        <span class="tag">MPPT</span>
-        <span class="tag">Onduleur</span>
-        <span class="tag">Energie stockage</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <div class="skill-icon"><img src="assets/icons/iot.png" alt="IoT icon"></div>
-      <h3>IoT & Communication</h3>
-      <p style="font-size:13px;color:var(--muted);line-height:1.7;">Conception de systèmes IoT industriels avec transmission de données en temps réel, dashboards de supervision et alertes distantes.</p>
-      <div class="skill-tags">
-        <span class="tag hot">MQTT</span>
-        <span class="tag hot">LoRa</span>
-        <span class="tag">Node-RED</span>
-        <span class="tag">GSM/GPRS</span>
-        <span class="tag">Modbus</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <div class="skill-icon"><img src="assets/icons/tools.png" alt="Tools icon"></div>
-      <h3>Outils & Simulation</h3>
-      <p style="font-size:13px;color:var(--muted);line-height:1.7;">Modélisation et simulation de systèmes de commande sous MATLAB/Simulink, Python pour traitement de données, et CAO électrique.</p>
-      <div class="skill-tags">
-        <span class="tag hot">MATLAB/Simulink</span>
-        <span class="tag">Python</span>
-        <span class="tag">AutoCAD Elec</span>
-        <span class="tag">LabVIEW</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-label">03 — Réalisations</div>
-  <h2 class="section-title">Projets<span style="color:var(--accent)">.</span></h2>
-  <div class="projects-list">
-
-    <div class="project-item">
-      <img class="project-thumb" src="assets/projects/01.png" alt="Système de pompage solaire" loading="lazy">
-      <span class="project-num">01</span>
-      <div class="project-info">
-        <h3>Système de pompage solaire intelligent</h3>
-        <p>Conception et réalisation d'un système de pompage d'eau automatisé alimenté par panneaux solaires avec régulation MPPT maison, gestion du niveau d'eau par capteurs ultrasoniques et interface LCD de supervision. Déployé dans une commune rurale à Vakinankaratra.</p>
-        <div class="skill-tags" style="margin-top:12px;">
-          <span class="tag hot">STM32</span><span class="tag">MPPT</span><span class="tag">C Embarqué</span><span class="tag">PCB custom</span>
-        </div>
-      </div>
-      <div class="project-meta">
-        <span class="project-type">PFE · Terrain</span>
-        <span class="project-year">2025</span>
-      </div>
-      <span class="project-arrow">→</span>
-    </div>
-
-    <div class="project-item">
-      <img class="project-thumb" src="assets/projects/02.png" alt="Régulateur PID digital" loading="lazy">
-      <span class="project-num">02</span>
-      <div class="project-info">
-        <h3>Régulateur PID digital pour four industriel</h3>
-        <p>Développement d'un régulateur de température PID sur microcontrôleur STM32 pour un four industriel local. Implémentation d'un algorithme d'auto-tuning, interface série RS485, et communication Modbus vers supervision PC.</p>
-        <div class="skill-tags" style="margin-top:12px;">
-          <span class="tag hot">STM32F4</span><span class="tag">Modbus RTU</span><span class="tag">PID</span><span class="tag">Thermocouple K</span>
-        </div>
-      </div>
-      <div class="project-meta">
-        <span class="project-type">Stage · Industriel</span>
-        <span class="project-year">2024</span>
-      </div>
-      <span class="project-arrow">→</span>
-    </div>
-
-    <div class="project-item">
-      <img class="project-thumb" src="assets/projects/03.png" alt="Monitoring IoT centrale solaire" loading="lazy">
-      <span class="project-num">03</span>
-      <div class="project-info">
-        <h3>Système de monitoring IoT pour centrale solaire</h3>
-        <p>Station de mesure autonome basée sur ESP32 : acquisition de données (tension, courant, irradiance), envoi via LoRa vers gateway, dashboard temps réel sur Node-RED avec alertes SMS via module GSM.</p>
-        <div class="skill-tags" style="margin-top:12px;">
-          <span class="tag hot">ESP32</span><span class="tag hot">LoRa</span><span class="tag">Node-RED</span><span class="tag">MQTT</span><span class="tag">GSM</span>
-        </div>
-      </div>
-      <div class="project-meta">
-        <span class="project-type">Projet académique</span>
-        <span class="project-year">2024</span>
-      </div>
-      <span class="project-arrow">→</span>
-    </div>
-
-    <div class="project-item">
-      <img class="project-thumb" src="assets/projects/04.png" alt="Banc de test automatisé" loading="lazy">
-      <span class="project-num">04</span>
-      <div class="project-info">
-        <h3>Banc de test automatisé pour cartes électroniques</h3>
-        <p>Conception d'un banc de test piloté par Arduino Mega permettant le test automatique de 12 paramètres sur des cartes de puissance. Interface Python pour génération de rapports PDF et statistiques de défauts.</p>
-        <div class="skill-tags" style="margin-top:12px;">
-          <span class="tag">Arduino Mega</span><span class="tag">Python</span><span class="tag">Serial COM</span><span class="tag">Relais matriciel</span>
-        </div>
-      </div>
-      <div class="project-meta">
-        <span class="project-type">Stage · Bureau étude</span>
-        <span class="project-year">2023</span>
-      </div>
-      <span class="project-arrow">→</span>
-    </div>
-
-    <div class="project-item">
-      <img class="project-thumb" src="assets/projects/05.png" alt="Onduleur 500W" loading="lazy">
-      <span class="project-num">05</span>
-      <div class="project-info">
-        <h3>Onduleur mono-phasé 500W — conception complète</h3>
-        <p>Conception complète d'un onduleur solaire 500W : étage DC/DC boost, pont H IGBT, génération PWM sinus modulée, filtre LC de sortie. PCB double couche sous KiCad, tests et caractérisation complète.</p>
-        <div class="skill-tags" style="margin-top:12px;">
-          <span class="tag hot">KiCad</span><span class="tag">IGBT</span><span class="tag">PWM SPWM</span><span class="tag">LTSpice</span>
-        </div>
-      </div>
-      <div class="project-meta">
-        <span class="project-type">Projet Tutoré</span>
-        <span class="project-year">2023</span>
-      </div>
-      <span class="project-arrow">→</span>
-    </div>
-
-    <div class="project-item">
-      <img class="project-thumb" src="assets/projects/02.png" alt="Tableau de bord industriel" loading="lazy">
-      <span class="project-num">06</span>
-      <div class="project-info">
-        <h3>Tableau de bord industriel pour supervision SCADA</h3>
-        <p>Réalisé une interface de supervision pour un système de contrôle industriel, avec visualisation des données temps réel, alertes automatiques, et protocoles Modbus/TCP pour pilotage à distance.</p>
-        <div class="skill-tags" style="margin-top:12px;">
-          <span class="tag hot">SCADA</span><span class="tag hot">Modbus</span><span class="tag">HMI</span><span class="tag">Node-RED</span>
-        </div>
-      </div>
-      <div class="project-meta">
-        <span class="project-type">Projet Freelance</span>
-        <span class="project-year">2025</span>
-      </div>
-      <span class="project-arrow">→</span>
-    </div>
-
-  </div>
-</section>
-
-<!-- SECURITY -->
-<section id="security">
-  <div class="section-label">04 — Sécurité</div>
-  <h2 class="section-title">Sécurité & fiabilité</h2>
-  <div class="security-grid">
-    <div class="security-card">
-      <h3>Sécurité firmware</h3>
-      <p>Conception de firmwares embarqués avec validation d'intégrité, gestion sécurisée des mises à jour OTA et protection contre les injections de code sur microcontrôleurs.</p>
-    </div>
-    <div class="security-card">
-      <h3>Réseaux industriels</h3>
-      <p>Architecture réseau segmentée pour SCADA/IoT, protocoles sécurisés et supervision distante avec alerte temps réel pour réduire les accès non autorisés.</p>
-    </div>
-    <div class="security-card">
-      <h3>Matériel fiable</h3>
-      <p>Choix de composants durables, protection contre les surtensions, compatibilité EMC et tests de robustesse pour garantir une installation industrielle de haut niveau.</p>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-label">05 — Parcours</div>
-  <h2 class="section-title">Expérience<span style="color:var(--accent)">.</span></h2>
-  <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="tl-period">JAN 2025 — JUIL 2025</div>
-      <div class="tl-title">Ingénieur stagiaire — PFE</div>
-      <div class="tl-org">Projet terrain · Zone rurale Vakinankaratra, Madagascar</div>
-      <div class="tl-desc">Conception, fabrication et déploiement d'un système complet de pompage solaire automatisé. Développement du firmware STM32, design PCB, tests en laboratoire puis installation terrain. Rédaction du rapport de fin d'études et soutenance devant jury.</div>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="tl-period">JUN 2024 — SEPT 2024</div>
-      <div class="tl-title">Stagiaire en bureau d'études électronique</div>
-      <div class="tl-org">Entreprise industrielle · Antananarivo, Madagascar</div>
-      <div class="tl-desc">Participation à la conception de systèmes de contrôle-commande pour équipements industriels. Développement d'un banc de test automatisé pour cartes de puissance. Rédaction de procédures de test et de documentation technique.</div>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="tl-period">JUIL 2023 — SEPT 2023</div>
-      <div class="tl-title">Stagiaire Automatismes</div>
-      <div class="tl-org">Industrie agroalimentaire · Antsirabe, Madagascar</div>
-      <div class="tl-desc">Stage de découverte industrielle : intervention sur automates Siemens S7-1200, programmation ladder, maintenance d'équipements de convoyage automatisé et rédaction de schémas électriques sous AutoCAD Electrical.</div>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="tl-period">2020 — 2025</div>
-      <div class="tl-title">Diplôme d'Ingénieur — Électronique & Commande</div>
-      <div class="tl-org">Université Polytechnique Antsirabe Vakinankaratra (UPA)</div>
-      <div class="tl-desc">Formation en 5 ans couvrant les fondamentaux de l'électronique, automatismes industriels, systèmes embarqués, traitement du signal, énergies renouvelables et gestion de projet. Spécialité Commande.</div>
-    </div>
-  </div>
-</section>
-
-<!-- GITHUB README -->
-<section id="readme">
-  <div class="section-label">06 — GitHub</div>
-  <h2 class="section-title">README central<span style="color:var(--accent)">...</span></h2>
-  <div class="readme-card">
-    <div class=\"readme-header\">[MD] README.md</div>
-    <div class="readme-body">
-      <h1>Tsinjo Anderson RATSIMBANANTENAINA</h1>
-      <div class="badge-row">
-        <span class="gh-badge green">Systèmes Embarqués</span>
-        <span class="gh-badge blue">Électronique</span>
-        <span class="gh-badge orange">Automatismes</span>
-        <span class="gh-badge purple">Énergie Solaire</span>
-      </div>
-      <p>Ingénieur électronique diplômé de l'Université Polytechnique d'Antsirabe (2025), spécialisé en systèmes embarqués et commande industrielle. Je conçois des solutions électroniques pour des problématiques réelles à Madagascar.</p>
-      <h2>Stack technique</h2>
-      <div class="skill-bar-row">
-        <div class="skill-bar-label"><span>C / C++ Embarqué</span><span>90%</span></div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:90%"></div></div>
-      </div>
-      <div class="skill-bar-row">
-        <div class="skill-bar-label"><span>STM32 / ESP32</span><span>85%</span></div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:85%"></div></div>
-      </div>
-      <div class="skill-bar-row">
-        <div class="skill-bar-label"><span>PCB Design (KiCad)</span><span>80%</span></div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:80%"></div></div>
-      </div>
-      <div class="skill-bar-row">
-        <div class="skill-bar-label"><span>MATLAB / Simulink</span><span>75%</span></div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:75%"></div></div>
-      </div>
-      <div class="skill-bar-row">
-        <div class="skill-bar-label"><span>PLC Siemens S7</span><span>70%</span></div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:70%"></div></div>
-      </div>
-      <h2> Repos épinglés</h2>
-      <p>→ <code>solar-pump-controller</code> — Régulateur MPPT sur STM32F4 pour pompe solaire autonome</p>
-      <p>→ <code>iot-energy-monitor</code> — Station IoT ESP32 + LoRa pour monitoring PV en temps réel</p>
-      <p>→ <code>pid-temperature-controller</code> — Régulateur PID digital Modbus RTU</p>
-      <p>→ <code>inverter-500W-pcb</code> — Fichiers KiCad d'un onduleur mono 500W</p>
-      <h2>Me contacter</h2>
-      <p> <code>tsinjomarkov0310@gmail.com</code> &nbsp;|&nbsp;  <code>+261 38 854 30 13</code> &nbsp;|&nbsp;  Antsirabe, Madagascar</p>
-    </div>
-  </div>
-</section>
-
-<!-- LINKEDIN -->
-<section id="linkedin">
-  <div class="section-label">07 — LinkedIn</div>
-  <h2 class="section-title">Profil technique<span style="color:var(--accent)">.</span></h2>
-  <div class="linkedin-card">
-    <div class="li-banner">
-      <div class="li-banner-text">ÉLECTRONIQUE · COMMANDE · EMBARQUÉ</div>
-    </div>
-    <div class="li-body" style="position:relative;">
-      <div class="li-avatar">
-        <img src="assets/images/1.png" alt="Photo d'identité de Tsinjo Anderson">
-      </div>
-      <div class="li-name">RATSIMBANANTENAINA Tsinjo Anderson</div>
-      <div class="li-headline">Ingénieur Électronique · Spécialiste Systèmes Embarqués & Commande Industrielle<br>Diplômé UPA Antsirabe · Promo 2025</div>
-      <div class="li-location">Antsirabe, Madagascar · Disponible pour opportunités</div>
-      <div class="li-about-title">À propos</div>
-      <div class="li-about-text">
-        Ingénieur électronique , passionné par les systèmes embarqués et la commande industrielle. J'ai développé une expertise solide en conception de PCB, programmation de microcontrôleurs (STM32, ESP32), automatismes PLC et systèmes d'énergie renouvelable appliqués au contexte malgache.<br><br>
-        Mon projet de fin d'études m'a permis de concevoir et déployer un système complet de pompage solaire autonome dans une zone rurale — de la conception circuit jusqu'à l'installation terrain.<br><br>
-        Open to: Poste ingénieur junior · Freelance · Collaboration sur projets IoT / embarqués.
-      </div>
-      <div class="li-about-title">Compétences clés</div>
-      <div class="li-skills-list">
-        <span class="li-skill">STM32 · ESP32 · PIC</span>
-        <span class="li-skill">PCB Design</span>
-        <span class="li-skill">C Embarqué</span>
-        <span class="li-skill">Automatismes PLC</span>
-        <span class="li-skill">MATLAB/Simulink</span>
-        <span class="li-skill">LoRa · MQTT · IoT</span>
-        <span class="li-skill">Énergie solaire</span>
-        <span class="li-skill">Régulation PID</span>
-        <span class="li-skill">Admin System</span>
-        <span class="li-skill">windows/Linux</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-label">08 — Contact</div>
-  <div class="contact-inner">
-    <div>
-      <h2 class="contact-cta">Travaillons<br>ensemble<span>.</span></h2>
-      <p style="font-size:14px;color:var(--muted);line-height:1.8;max-width:400px;">Je suis disponible pour des postes d'ingénieur junior, des missions freelance en électronique embarquée, ou des collaborations sur des projets technologiques à impact à Madagascar.</p>
-      <div class="contact-links">
-        <a href="tel:+261388543013" class="contact-link">
-          <span class="contact-link-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.09 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.12 1.05.38 2.07.76 3.03a2 2 0 0 1-.45 2.11L8.91 10.91a16 16 0 0 0 6 6l1.05-1.05a2 2 0 0 1 2.11-.45c.96.38 1.98.64 3.03.76A2 2 0 0 1 22 16.92z" stroke="#00e5a0" stroke-width="1" fill="none"/></svg>
-          </span>
+    <section class="section section-muted" id="projects" aria-labelledby="projects-title">
+      <div class="section-wrap">
+        <div class="section-heading projects-heading">
           <div>
-            <div style="color:var(--muted);font-size:10px;letter-spacing:2px;margin-bottom:4px;">TÉLÉPHONE</div>
-            +261 38 854 30 13
+            <p class="eyebrow"><span data-fr="Réalisations">Engineering work</span></p>
+              <h2 id="projects-title" data-fr="Projets techniques.">Engineering projects.</h2>
           </div>
-        </a>
-        <a href="mailto:tsinjomarkov0310@gmail.com" class="contact-link">
-          <span class="contact-link-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8l8.5 6L20 8" stroke="#00e5a0" stroke-width="1.2" fill="none"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="#00e5a0" stroke-width="1" fill="none"/></svg>
-          </span>
-          <div>
-            <div style="color:var(--muted);font-size:10px;letter-spacing:2px;margin-bottom:4px;">EMAIL</div>
-            tsinjomarkov0310@gmail.com
-          </div>
-        </a>
-        <a href="https://github.com/tsinjo-anderson" class="contact-link" target="_blank" rel="noopener noreferrer">
-          <span class="contact-link-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 .5C5.73.5.87 5.36.87 11.63c0 4.77 3.09 8.83 7.38 10.26.54.1.74-.23.74-.52 0-.26-.01-.96-.01-1.88-3 .65-3.62-1.45-3.62-1.45-.49-1.25-1.2-1.58-1.2-1.58-.98-.67.07-.66.07-.66 1.08.08 1.65 1.12 1.65 1.12.96 1.66 2.52 1.18 3.14.9.1-.7.38-1.18.69-1.45-2.4-.27-4.93-1.2-4.93-5.34 0-1.18.42-2.15 1.11-2.91-.11-.28-.48-1.39.11-2.89 0 0 .9-.29 2.95 1.1a10.2 10.2 0 0 1 2.69-.36c.91 0 1.83.12 2.69.36 2.05-1.39 2.95-1.1 2.95-1.1.59 1.5.22 2.61.11 2.89.69.76 1.11 1.73 1.11 2.91 0 4.15-2.54 5.07-4.96 5.33.39.33.74.98.74 1.98 0 1.43-.01 2.58-.01 2.93 0 .29.2.63.75.52 4.29-1.43 7.38-5.49 7.38-10.26C23.13 5.36 18.27.5 12 .5z" stroke="#00e5a0" stroke-width="0.5" fill="none"/></svg>
-          </span>
-          <div>
-            <div style="color:var(--muted);font-size:10px;letter-spacing:2px;margin-bottom:4px;">GITHUB</div>
-            github.com/tsinjo-anderson
-          </div>
-        </a>
-        <a href="https://linkedin.com/in/tsinjo-anderson" class="contact-link" target="_blank" rel="noopener noreferrer">
-          <span class="contact-link-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 1 1-8 0" stroke="#00e5a0" stroke-width="1.2" fill="none"/><circle cx="12" cy="12" r="9" stroke="#00e5a0" stroke-width="1" fill="none"/></svg>
-          </span>
-          <div>
-            <div style="color:var(--muted);font-size:10px;letter-spacing:2px;margin-bottom:4px;">LINKEDIN</div>
-            linkedin.com/in/tsinjo-anderson
-          </div>
-        </a>
+            <p class="section-lead" data-fr="Les projets déjà présentés dans mon portfolio. Les fiches sont volontairement limitées aux informations disponibles.">Projects documented in my existing portfolio. Each entry is limited to the information currently available.</p>
+        </div>
+        <div class="filter-list" role="group" aria-label="Filter projects by field" data-fr-aria-label="Filtrer les projets par domaine">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true" data-fr="Tous">All</button>
+            <button class="filter-button" type="button" data-filter="embarque" aria-pressed="false" data-fr="Embarqué">Embedded</button>
+            <button class="filter-button" type="button" data-filter="automatisme" aria-pressed="false" data-fr="Automatisme">Automation</button>
+          <button class="filter-button" type="button" data-filter="iot" aria-pressed="false">IoT</button>
+            <button class="filter-button" type="button" data-filter="energie" aria-pressed="false" data-fr="Énergie">Energy</button>
+            <button class="filter-button" type="button" data-filter="electronique" aria-pressed="false" data-fr="Électronique">Electronics</button>
+        </div>
+        <p class="filter-status" aria-live="polite"></p>
+        <div class="projects-grid">
+          <article class="project-card" data-category="embarque energie automatisme">
+            <div class="project-card-head"><span class="project-type" data-fr="Projet de fin d’études · 2025">Master's capstone project · 2025</span></div>
+            <h3 data-fr="Système de pompage solaire">Solar water pumping system</h3>
+            <p data-fr="Conception d’un système de pompage automatisé alimenté par panneaux solaires, avec régulation MPPT, mesure du niveau d’eau et interface LCD. Le projet est décrit comme déployé dans une commune rurale du Vakinankaratra.">Design of an automated, solar-powered water pumping system with MPPT control, water-level measurement and an LCD interface. The project is described as deployed in a rural commune in Vakinankaratra.</p>
+            <ul class="tag-list"><li>STM32</li><li>MPPT</li><li data-fr="C embarqué">Embedded C</li><li>PCB</li></ul>
+            <details class="project-details"><summary data-fr="Champs à compléter">Details to add</summary><p data-fr="Problématique détaillée, composants, principe de fonctionnement, résultats mesurés, photographies, schéma et lien vers la documentation.">Detailed problem statement, components, operating principle, measured results, photographs, diagram and documentation link.</p></details>
+          </article>
+          <article class="project-card" data-category="embarque automatisme electronique">
+            <div class="project-card-head"><span class="project-type" data-fr="Stage · 2024">Internship · 2024</span></div>
+            <h3 data-fr="Régulateur PID numérique">Digital PID controller</h3>
+            <p data-fr="Régulation de température sur microcontrôleur STM32, avec communication série RS485 et Modbus vers un système de supervision.">Temperature control using an STM32 microcontroller, with RS485 and Modbus serial communication to a monitoring system.</p>
+            <ul class="tag-list"><li>STM32F4</li><li>PID</li><li>Modbus RTU</li><li>Thermocouple K</li></ul>
+            <details class="project-details"><summary data-fr="Champs à compléter">Details to add</summary><p data-fr="Problématique détaillée, composants, principe de fonctionnement, résultats mesurés, photographies, schéma et lien vers la documentation.">Detailed problem statement, components, operating principle, measured results, photographs, diagram and documentation link.</p></details>
+          </article>
+          <article class="project-card" data-category="embarque iot energie">
+            <div class="project-card-head"><span class="project-type" data-fr="Projet académique · 2024">Academic project · 2024</span></div>
+            <h3 data-fr="Monitoring IoT d’une centrale solaire">IoT monitoring for a solar power system</h3>
+            <p data-fr="Station de mesure ESP32 pour tension, courant et irradiance, transmission LoRa vers une passerelle et visualisation avec Node-RED.">An ESP32 measurement station for voltage, current and irradiance, with LoRa transmission to a gateway and visualisation in Node-RED.</p>
+            <ul class="tag-list"><li>ESP32</li><li>LoRa</li><li>Node-RED</li><li>MQTT</li><li>GSM</li></ul>
+            <details class="project-details"><summary data-fr="Champs à compléter">Details to add</summary><p data-fr="Problématique détaillée, composants, principe de fonctionnement, résultats mesurés, photographies, schéma et lien vers la documentation.">Detailed problem statement, components, operating principle, measured results, photographs, diagram and documentation link.</p></details>
+          </article>
+          <article class="project-card" data-category="electronique embarque">
+            <div class="project-card-head"><span class="project-type" data-fr="Stage · 2023">Internship · 2023</span></div>
+            <h3 data-fr="Banc de test pour cartes électroniques">Electronic board test bench</h3>
+            <p data-fr="Banc piloté par Arduino Mega pour automatiser le contrôle de paramètres sur des cartes de puissance, avec une interface Python de génération de rapports.">An Arduino Mega-controlled test bench to automate checks on power boards, with a Python interface for generating reports.</p>
+            <ul class="tag-list"><li>Arduino Mega</li><li>Python</li><li data-fr="Série">Serial</li><li data-fr="Relais">Relays</li></ul>
+            <details class="project-details"><summary data-fr="Champs à compléter">Details to add</summary><p data-fr="Problématique détaillée, composants, principe de fonctionnement, résultats mesurés, photographies, schéma et lien vers la documentation.">Detailed problem statement, components, operating principle, measured results, photographs, diagram and documentation link.</p></details>
+          </article>
+          <article class="project-card" data-category="electronique energie embarque">
+            <div class="project-card-head"><span class="project-type" data-fr="Projet tutoré · 2023">Supervised project · 2023</span></div>
+            <h3 data-fr="Onduleur monophasé">Single-phase inverter</h3>
+            <p data-fr="Étude et conception d’un onduleur solaire de 500 W, comprenant un étage boost, un pont en H, une commande PWM sinusoïdale et un filtre LC.">Study and design of a 500 W solar inverter, including a boost stage, an H-bridge, sinusoidal PWM control and an LC filter.</p>
+            <ul class="tag-list"><li>KiCad</li><li>IGBT</li><li>SPWM</li><li>LTspice</li></ul>
+            <details class="project-details"><summary data-fr="Champs à compléter">Details to add</summary><p data-fr="Problématique détaillée, composants, principe de fonctionnement, résultats mesurés, photographies, schéma et lien vers la documentation.">Detailed problem statement, components, operating principle, measured results, photographs, diagram and documentation link.</p></details>
+          </article>
+          <article class="project-card" data-category="automatisme iot">
+            <div class="project-card-head"><span class="project-type" data-fr="Projet freelance · 2025">Freelance project · 2025</span></div>
+            <h3 data-fr="Tableau de supervision industrielle">Industrial monitoring dashboard</h3>
+            <p data-fr="Interface de supervision pour un système de contrôle industriel, avec visualisation des données, alertes et communication Modbus/TCP.">Monitoring interface for an industrial control system, with data visualisation, alerts and Modbus/TCP communication.</p>
+            <ul class="tag-list"><li>SCADA</li><li>Modbus</li><li>HMI</li><li>Node-RED</li></ul>
+            <details class="project-details"><summary data-fr="Champs à compléter">Details to add</summary><p data-fr="Problématique détaillée, composants, principe de fonctionnement, résultats mesurés, photographies, schéma et lien vers la documentation.">Detailed problem statement, components, operating principle, measured results, photographs, diagram and documentation link.</p></details>
+          </article>
+        </div>
       </div>
-    </div>
-    <div>
-      <div class="contact-form">
-        <div class="form-field">
-          <label>Votre nom</label>
-          <input type="text" placeholder="Ex: Jean Dupont">
-        </div>
-        <div class="form-field">
-          <label>Votre email</label>
-          <input type="email" placeholder="email@exemple.com">
-        </div>
-        <div class="form-field">
-          <label>Objet</label>
-          <input type="text" placeholder="Proposition de collaboration...">
-        </div>
-        <div class="form-field">
-          <label>Message</label>
-          <textarea placeholder="Décrivez votre projet ou opportunité..."></textarea>
-        </div>
-        <button type="button" class="submit-btn" onclick="alert('Message envoyé ! Je vous répondrai dans les plus brefs délais.')">Envoyer le message →</button>
+    </section>
+
+    <section class="section section-wrap" id="training" aria-labelledby="training-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span data-fr="Transmission">Teaching</span></p>
+        <h2 id="training-title" data-fr="Formation et accompagnement.">Teaching and learning support.</h2>
+        <p class="section-lead" data-fr="J’initie et j’organise des activités pédagogiques. Expliquer, faire pratiquer et accompagner des apprenants fait partie intégrante de mon parcours.">I initiate and organise learning activities. Explaining concepts, providing practical exercises and supporting learners are an important part of my work.</p>
       </div>
-    </div>
-  </div>
-</section>
+      <div class="training-grid">
+        <article class="training-card"><span class="field-label" data-fr="Mathématiques">Mathematics</span><h3 data-fr="Des cours adaptés au niveau">Teaching adapted to each level</h3><p data-fr="Cours et activités pédagogiques destinés aux collégiens et lycéens, y compris en mathématiques de niveau terminale.">Lessons and learning activities for middle- and high-school students, including final-year mathematics.</p></article>
+        <article class="training-card"><span class="field-label" data-fr="Robotique">Robotics</span><h3 data-fr="Découvrir en pratiquant">Learning through practice</h3><p data-fr="Initiation et apprentissage de la robotique, avec des activités conçues pour rendre les notions techniques accessibles.">Introductory robotics activities designed to make technical concepts accessible through practice.</p></article>
+        <article class="training-card"><span class="field-label" data-fr="Accompagnement">Learner support</span><h3 data-fr="Plusieurs publics, plusieurs cadres">Supporting learners in different settings</h3><p data-fr="Accompagnement d’élèves et d’étudiants universitaires, ainsi qu’interventions pédagogiques auprès d’établissements universitaires privés.">Support for school pupils and university students, as well as teaching activities at private higher-education institutions.</p></article>
+      </div>
+    </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-copy">
-    © 2025 <span>RATSIMBANANTENAINA Tsinjo Anderson</span> — Tous droits réservés
-  </div>
-  <div class="footer-links">
-    <a href="mailto:tsinjomarkov0310@gmail.com">Email</a>
-    <a href="tel:+261388543013">Téléphone</a>
-    <a href="https://github.com/tsinjo-anderson" target="_blank" rel="noopener noreferrer">GitHub</a>
-    <a href="https://linkedin.com/in/tsinjo-anderson" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-  </div>
-</footer>
+    <section class="section section-muted" id="experience" aria-labelledby="experience-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow"><span data-fr="Parcours">Education</span></p>
+          <h2 id="experience-title" data-fr="Études et formations.">Studies and training.</h2>
+        </div>
+        <div class="experience-grid">
+          <div>
+            <h3 class="subsection-title" data-fr="Formation académique">Academic education</h3>
+            <ol class="timeline">
+              <li><span class="timeline-period">2025</span><h4 data-fr="Master 2 · Ingénierie électronique et commande">Master's degree (year 2) · Electronics Engineering and Control</h4><p>Université de Vakinankaratra, Antsirabe.</p></li>
+              <li><span class="timeline-period">2023</span><h4 data-fr="Licence · Électronique et commande">Bachelor's degree · Electronics and Control</h4><p>IES Antsirabe Vakinankaratra.</p></li>
+              <li><span class="timeline-period">2019</span><h4 data-fr="Baccalauréat scientifique">Science-track baccalaureate</h4><p>Lycée Betafo.</p></li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="subsection-title" data-fr="Formations complémentaires">Additional training</h3>
+            <ol class="timeline">
+              <li><span class="timeline-period">2024</span><h4>Web Freelancer Malagasy</h4><p data-fr="Ministère de l’Enseignement Technique.">Ministry of Technical Education.</p></li>
+              <li><span class="timeline-period" data-fr="Formation">Training</span><h4>Leadership &amp; management</h4><p>Tily Eto Madagasikara.</p></li>
+              <li><span class="timeline-period" data-fr="Formation">Training</span><h4 data-fr="Premiers secours">First aid</h4><p>Croix-Rouge Malagasy.</p></li>
+              <li><span class="timeline-period">2019</span><h4>MS Office</h4><p>INATE Antsirabe.</p></li>
+            </ol>
+          </div>
+        </div>
+        <details class="more-education">
+          <summary data-fr="Autres diplômes">Earlier qualifications</summary>
+          <p>BEPC, Collège Les Trois Pins Betafo (2015) · CEPE, Collège Les Trois Pins Betafo (2011).</p>
+        </details>
+      </div>
+    </section>
 
-<script src="assets/js/main.js"></script>
+    <section class="section section-muted" id="culture" aria-labelledby="culture-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow"><span data-fr="Partage de connaissances">Knowledge sharing</span></p>
+          <h2 id="culture-title" data-fr="Culture scientifique et technologique.">Science and technology notes.</h2>
+          <p class="section-lead" data-fr="Des notes pédagogiques courtes sur des principes utiles en électronique et en systèmes techniques. Ce sont des articles de vulgarisation, pas des publications scientifiques évaluées par les pairs.">Short educational notes on principles used in electronics and technical systems. These are explanatory articles, not peer-reviewed scientific publications.</p>
+        </div>
+        <div class="science-grid">
+          <article class="science-card">
+            <span class="field-label" data-fr="Mesure · conversion">Measurement · conversion</span>
+            <h3 data-fr="Du capteur à la valeur numérique">From sensor to digital reading</h3>
+            <p data-fr="Un capteur analogique produit un signal électrique ; un convertisseur analogique-numérique (CAN) permet au microcontrôleur de le traiter.">An analogue sensor produces an electrical signal; an analogue-to-digital converter (ADC) lets a microcontroller process it.</p>
+            <details class="science-details">
+              <summary data-fr="Lire la note">Read the note</summary>
+              <div class="science-body">
+                <h4 data-fr="Principe">Principle</h4>
+                <p data-fr="Le CAN échantillonne une tension et la quantifie en une valeur numérique. La plage d’entrée, la résolution, le bruit et l’étalonnage conditionnent l’interprétation du résultat. Le signal doit rester dans les limites électriques du composant.">An ADC samples a voltage and quantises it into a digital value. Input range, resolution, noise and calibration affect how the result should be interpreted. The signal must remain within the component's electrical limits.</p>
+                <figure class="technical-flow">
+                  <ol><li data-fr="Capteur">Sensor</li><li data-fr="Adaptation du signal">Signal conditioning</li><li data-fr="CAN">ADC</li><li data-fr="Microcontrôleur">Microcontroller</li></ol>
+                  <figcaption data-fr="Chaîne de mesure simplifiée ; le conditionnement dépend du capteur.">Simplified measurement chain; signal conditioning depends on the sensor.</figcaption>
+                </figure>
+                <h4 data-fr="Exemple d’application">Practical example</h4>
+                <p data-fr="Pour suivre une tension dans un système solaire, on adapte le signal à l’entrée du CAN, puis on convertit sa valeur numérique en unité physique à l’aide des caractéristiques du montage.">To monitor a voltage in a solar system, condition the signal for the ADC input, then convert the digital reading into a physical unit using the circuit's characteristics.</p>
+                <p class="science-source"><span data-fr="Référence :">Reference:</span> <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/adc/index.html" target="_blank" rel="noopener noreferrer"><span data-fr="Documentation officielle Espressif — CAN ESP32">Espressif documentation — ESP32 ADC</span></a>.</p>
+              </div>
+            </details>
+          </article>
+          <article class="science-card">
+            <span class="field-label" data-fr="Embarqué · commande">Embedded systems · control</span>
+            <h3 data-fr="Le rôle d’un microcontrôleur">What a microcontroller does</h3>
+            <p data-fr="Un microcontrôleur exécute un programme et relie des entrées, une logique de traitement et des sorties de commande.">A microcontroller runs a program and connects inputs, processing logic and control outputs.</p>
+            <details class="science-details">
+              <summary data-fr="Lire la note">Read the note</summary>
+              <div class="science-body">
+                <h4 data-fr="Principe">Principle</h4>
+                <p data-fr="Le programme lit des entrées numériques ou analogiques, applique une logique, puis commande des sorties. Une broche GPIO fournit un signal logique : elle ne remplace pas un étage de puissance conçu pour piloter directement une charge.">The program reads digital or analogue inputs, applies logic, then drives outputs. A GPIO pin provides a logic signal; it is not a substitute for a power stage designed to drive a load.</p>
+                <figure class="technical-flow">
+                  <ol><li data-fr="Capteur">Sensor</li><li data-fr="Traitement MCU">MCU processing</li><li data-fr="Interface de commande">Driver interface</li><li data-fr="Actionneur">Actuator</li></ol>
+                  <figcaption data-fr="La commande d’une charge nécessite une interface adaptée à ses caractéristiques.">Driving a load requires an interface suited to its electrical characteristics.</figcaption>
+                </figure>
+                <h4 data-fr="Exemple d’application">Practical example</h4>
+                <p data-fr="Dans un contrôle de niveau d’eau, un capteur fournit une mesure, le microcontrôleur compare cette mesure à une consigne et une interface adaptée peut commander la pompe.">In a water-level control system, a sensor provides a reading, the microcontroller compares it with a setpoint, and a suitable driver can switch the pump.</p>
+                <p class="science-source"><span data-fr="Références : guides">References: Espressif</span> <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/gpio.html" target="_blank" rel="noopener noreferrer">GPIO</a> <span data-fr="et">and</span> <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/adc/index.html" target="_blank" rel="noopener noreferrer">ADC</a> <span data-fr="d’Espressif.">guides.</span></p>
+              </div>
+            </details>
+          </article>
+          <article class="science-card">
+            <span class="field-label" data-fr="Énergie · photovoltaïque">Energy · photovoltaics</span>
+            <h3 data-fr="Du panneau solaire au stockage">From solar panel to storage</h3>
+            <p data-fr="Une cellule photovoltaïque convertit une partie du rayonnement reçu en électricité ; le reste du système adapte cette énergie aux usages.">A photovoltaic cell converts part of the incoming sunlight into electricity; the rest of the system adapts that energy to its intended use.</p>
+            <details class="science-details">
+              <summary data-fr="Lire la note">Read the note</summary>
+              <div class="science-body">
+                <h4 data-fr="Principe">Principle</h4>
+                <p data-fr="Les cellules sont assemblées en modules, puis en panneaux ou en champs. Dans un système autonome, un régulateur gère la charge de la batterie ; un régulateur MPPT ajuste le point de fonctionnement du champ solaire. Un onduleur est nécessaire lorsque la charge requiert du courant alternatif.">Cells are assembled into modules and then into panels or arrays. In an off-grid system, a charge controller manages battery charging; an MPPT controller adjusts the array's operating point. An inverter is needed when a load requires AC power.</p>
+                <figure class="technical-flow">
+                  <ol><li data-fr="Rayonnement">Sunlight</li><li data-fr="Module PV">PV module</li><li data-fr="Régulation">Control</li><li data-fr="Batterie / charge">Battery / load</li></ol>
+                  <figcaption data-fr="Architecture de principe ; le dimensionnement dépend des charges, du site et des équipements.">Conceptual architecture; sizing depends on the loads, site and equipment.</figcaption>
+                </figure>
+                <h4 data-fr="Exemple d’application">Practical example</h4>
+                <p data-fr="Pour étudier un pompage solaire, on commence par documenter les besoins de la pompe et les conditions du site, puis on vérifie la compatibilité des panneaux, de la régulation, du stockage éventuel et du moteur.">For a solar pumping system, first document the pump requirements and site conditions, then check the compatibility of the panels, controller, any storage and the motor.</p>
+                <p class="science-source"><span data-fr="Référence :">Reference:</span> <a href="https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics" target="_blank" rel="noopener noreferrer">U.S. Department of Energy — Solar Photovoltaic Technology Basics</a>.</p>
+              </div>
+            </details>
+          </article>
+          <article class="science-card">
+            <span class="field-label" data-fr="Réseaux · vidéosurveillance">Networking · video surveillance</span>
+            <h3 data-fr="Caméra IP et réseau local">IP cameras on a local network</h3>
+            <p data-fr="Une caméra IP transmet des données vidéo sur un réseau ; le câblage et l’enregistrement dépendent de l’architecture retenue.">An IP camera sends video data over a network; cabling and recording depend on the chosen architecture.</p>
+            <details class="science-details">
+              <summary data-fr="Lire la note">Read the note</summary>
+              <div class="science-body">
+                <h4 data-fr="Principe">Principle</h4>
+                <p data-fr="Une caméra IP connectée en Ethernet échange des données avec un réseau local et peut transmettre son flux à un enregistreur réseau. Une caméra analogique utilise un signal vidéo transmis vers un enregistreur compatible. La compatibilité entre équipements IP dépend notamment de leur conformité documentée aux profils concernés.">An Ethernet-connected IP camera exchanges data with a local network and can send its stream to a network video recorder. An analogue camera sends a video signal to a compatible recorder. IP equipment interoperability depends, among other things, on documented conformance to the relevant profiles.</p>
+                <figure class="technical-flow">
+                  <ol><li data-fr="Caméra IP">IP camera</li><li data-fr="Réseau Ethernet">Ethernet network</li><li data-fr="Enregistreur réseau">Network recorder</li></ol>
+                  <figcaption data-fr="Schéma logique simplifié ; une alimentation PoE n’est possible que si les équipements la prennent en charge.">Simplified logical diagram; PoE is available only when supported by the equipment.</figcaption>
+                </figure>
+                <h4 data-fr="Exemple d’application">Practical example</h4>
+                <p data-fr="Lors d’une installation, vérifier les interfaces prises en charge, les besoins d’alimentation, le câblage et la compatibilité annoncée des caméras et de l’enregistreur avant la configuration.">Before configuration, check supported interfaces, power requirements, cabling and the stated compatibility of cameras and recorder.</p>
+                <p class="science-source"><span data-fr="Référence :">Reference:</span> <a href="https://www.onvif.org/profiles/" target="_blank" rel="noopener noreferrer">ONVIF — <span data-fr="profils d’interopérabilité des appareils vidéo sur IP">interoperability profiles for IP video devices</span></a>.</p>
+              </div>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="ongoing-work" aria-labelledby="ongoing-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span data-fr="En cours">In progress</span></p>
+        <h2 id="ongoing-title" data-fr="Travaux en cours.">Current work.</h2>
+      </div>
+      <div class="ongoing-card">
+        <span class="field-label" data-fr="MVR · en cours">MVR · in progress</span>
+        <p data-fr="L’intitulé exact et les détails de ces travaux restent à confirmer. Cette rubrique pourra accueillir des études, recherches et prototypes lorsque leur présentation sera validée.">The full title and details of this work are still to be confirmed. This section can later feature studies, research and prototypes once their presentation has been approved.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="documentation" aria-labelledby="documentation-title">
+      <div class="section-wrap documentation">
+        <div>
+          <p class="eyebrow"><span data-fr="Notes techniques">Technical notes</span></p>
+          <h2 id="documentation-title" data-fr="Documentation et publications.">Documentation and publications.</h2>
+        </div>
+        <p data-fr="Cette section pourra accueillir des études détaillées, des schémas et des documents de projet. Les notes de vulgarisation sont présentées dans la rubrique « Culture scientifique et technologique ».">This section can host detailed studies, diagrams and project documents. Explanatory articles are in the “Science and technology notes” section.</p>
+      </div>
+    </section>
+
+    <section class="section section-wrap opportunities" id="opportunities" aria-labelledby="opportunities-title">
+      <div class="opportunities-intro">
+        <p class="eyebrow"><span data-fr="Collaboration">Collaboration</span></p>
+        <h2 id="opportunities-title" data-fr="Ouvert à de nouvelles opportunités">OPEN TO NEW OPPORTUNITIES</h2>
+        <p data-fr="Ingénieur en électronique et prestataire de services techniques indépendant, je suis ouvert aux opportunités professionnelles à Antsirabe, aux contrats à distance ainsi qu’aux collaborations techniques et entrepreneuriales.">As an independent electronics engineer and technical service provider, I am open to full-time opportunities in Antsirabe, remote contracts and technical or business collaborations.</p>
+        <p data-fr="Que ce soit pour intégrer une équipe, participer à un projet, réaliser une mission ou développer un partenariat avec KRUKOV TEK, je reste disponible pour échanger sur les possibilités de collaboration.">Whether joining a team, contributing to a project, taking on an assignment or developing a partnership with KRUKOV TEK, I welcome a conversation about working together.</p>
+      </div>
+      <div class="opportunity-grid">
+        <article class="opportunity-card">
+          <span class="field-label">Antsirabe</span>
+          <h3 data-fr="Emploi local">Local employment</h3>
+          <p data-fr="Poste à temps plein en électronique, maintenance, réseaux, installations techniques, automatisme ou technologies.">Full-time role in electronics, maintenance, networking, technical installations, automation or technology.</p>
+          <a class="opportunity-link" href="#contact" data-contact-topic="local-job"><span data-fr="Échanger sur un poste">Discuss a role</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="opportunity-card">
+          <span class="field-label" data-fr="À distance">Remote</span>
+          <h3 data-fr="Missions et contrats">Assignments and contracts</h3>
+          <p data-fr="Contrats en ligne, prestations ponctuelles ou régulières et accompagnement technique à distance.">Online contracts, short- or long-term technical services and remote support.</p>
+          <a class="opportunity-link" href="#contact" data-contact-topic="remote-contract"><span data-fr="Présenter une mission">Discuss an assignment</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="opportunity-card">
+          <span class="field-label">KRUKOV TEK</span>
+          <h3 data-fr="Partenariats">Partnerships</h3>
+          <p data-fr="Collaborations en électronique, installations, réseaux, vidéosurveillance, IoT, robotique, maintenance ou formation.">Work in electronics, installations, networking, video surveillance, IoT, robotics, maintenance or training.</p>
+          <a class="opportunity-link" href="#contact" data-contact-topic="krukov-partnership"><span data-fr="Proposer une collaboration">Explore a partnership</span> <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow"><span data-fr="Contact">Contact</span></p>
+        <h2 id="contact-title" data-fr="Parlons de votre projet.">Let's discuss your project.</h2>
+        <p data-fr="Pour une question, une collaboration ou un échange autour d’un projet technique, vous pouvez m’écrire directement.">For questions, collaboration proposals or a conversation about a technical project, you can contact me directly.</p>
+        <a class="contact-email" href="mailto:tsinjomarkov0310@gmail.com">tsinjomarkov0310@gmail.com <span aria-hidden="true">↗</span></a>
+        <a class="contact-phone" href="tel:+261388543013">+261 38 854 30 13</a>
+        <p class="contact-location">Antsirabe, Madagascar</p>
+        <div class="social-links">
+          <a href="https://github.com/tsinjo-engineering/tsinjo-anderson-portfolio" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://linkedin.com/in/tsinjo-anderson" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" action="mailto:tsinjomarkov0310@gmail.com" method="post" enctype="text/plain">
+      <h3 data-fr="Envoyer un message">Send a message</h3>
+      <p class="form-note" data-fr="Votre application de messagerie s’ouvrira pour envoyer le message. Le site ne collecte ni ne transmet vos données.">Your email application will open to prepare the message. This website does not collect or transmit your data.</p>
+      <label for="request-type" data-fr="Type de demande">Enquiry type</label>
+        <select id="request-type" name="topic" required>
+        <option value="" selected disabled data-fr="Choisir une option">Select an option</option>
+        <option value="local-job" data-fr="Emploi à Antsirabe">Employment in Antsirabe</option>
+        <option value="remote-contract" data-fr="Mission ou contrat à distance">Remote assignment or contract</option>
+        <option value="krukov-partnership" data-fr="Partenariat avec KRUKOV TEK">Partnership with KRUKOV TEK</option>
+        <option value="other" data-fr="Autre demande">Other enquiry</option>
+        </select>
+      <label for="sender-name" data-fr="Votre nom">Your name</label>
+        <input id="sender-name" name="name" type="text" autocomplete="name" required>
+      <label for="sender-email" data-fr="Votre adresse e-mail">Your email address</label>
+        <input id="sender-email" name="email" type="email" autocomplete="email" required>
+      <label for="message-subject" data-fr="Objet">Subject</label>
+        <input id="message-subject" name="subject" type="text" required>
+      <label for="message-body" data-fr="Message">Message</label>
+        <textarea id="message-body" name="message" rows="5" required></textarea>
+      <button class="button button-primary" type="submit"><span data-fr="Préparer le message">Prepare email</span> <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top" aria-label="Tsinjo Anderson — home" data-fr-aria-label="Tsinjo Anderson — accueil"><span class="brand-name">TSINJO ANDERSON</span><span class="brand-descriptor" data-fr="Ingénierie électronique et technologies appliquées">Electronics Engineering &amp; Applied Technology</span></a>
+    <p data-fr="Ingénieur en électronique · Antsirabe, Madagascar">Electronics Engineer · Antsirabe, Madagascar</p>
+    <p>© <span id="current-year">2026</span> Tsinjo Anderson</p>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

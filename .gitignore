@@ -12,10 +12,18 @@ yarn-error.log*
 
 # Environment files
 .env
+.env.*
+!.env.example
+
+# Unreviewed original photographs stay local
+/img/
+
+# Private documents stay local
+/assets/cv/
 
 # OS generated files
 ehthumbs.db
-Icon?
+/Icon?
 
 # IDE folders
 .vscode/

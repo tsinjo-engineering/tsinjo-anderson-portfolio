@@ -8,15 +8,27 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Prepare public site
+        run: |
+          mkdir -p site/assets/css site/assets/icons site/assets/js site/assets/images site/assets/projects
+          cp index.html site/
+          cp assets/css/style.css site/assets/css/
+          cp assets/icons/favicon.svg site/assets/icons/
+          cp assets/js/main.js site/assets/js/
+          cp assets/images/profile-portrait.jpg assets/images/portrait-antserabe.jpg site/assets/images/
+          cp assets/projects/starlink-installation.jpg assets/projects/field-installation-pending.jpg site/assets/projects/
+          touch site/.nojekyll
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
-          publish_dir: ./
+          publish_dir: ./site
           user_name: "github-actions[bot]"
           user_email: "github-actions[bot]@users.noreply.github.com"
